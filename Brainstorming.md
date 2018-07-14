@@ -13,4 +13,6 @@ Minority report option -- When person goes to FFL, using a neural network, the a
 
 This is first shot at brainstorming on what we could do as final project.  Something to highlight our skills learned in bootcamp.  
 
+## Idea #2 - Cryptocurrency Prediction
+
 
