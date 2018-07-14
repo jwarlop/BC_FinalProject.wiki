@@ -1,5 +1,6 @@
-Brainstorming for project
+Brainstorming for project - Put your thoughts for type of project we'll do
 
+## Idea #1 - Firearm Registration
 Bootcamp Technologies Used: Web Scraping, Blockchain, Flask, Neural Networks(or some other algorithm), Mongo(some database), JavaScript, HTML, SQL, Machine Learning, Cryptography, Python
 
 First shot - Using blockchain technology to register gun sales at point of sale.  The front end of this application will have a web page that can be used by gun reseller(person with FFL).  Upon initial sale of firearm the seller will enter information for new gun owner -- address, age, etc.  The application will check that the firearm is approved by the state department of justice(web scraping).  The application will also have an instant background check capability(check database for buyer) -- can this person buy a firearm?
